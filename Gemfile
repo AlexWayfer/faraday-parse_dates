@@ -18,7 +18,7 @@ end
 group :test do
   gem 'rspec', '~> 3.0'
 
-  gem 'simplecov', '~> 1.3.0'
+  gem 'simplecov', '~> 1.4.0'
   gem 'simplecov-cobertura', '~> 4.0'
 end
 
